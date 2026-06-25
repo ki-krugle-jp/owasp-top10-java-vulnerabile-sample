@@ -1,0 +1,7 @@
+This demo intentionally assumes outdated or weak third-party usage patterns for supply-chain detection exercises.
+
+- log4j-core 2.14.1 (reference only, not bundled)
+- jackson-databind 2.9.9 (reference only, not bundled)
+- commons-collections 3.2.1 (reference only, not bundled)
+- Plugin update flow downloads unsigned content over HTTP and stores it without verification.
+- Deserialization flow accepts untrusted bytes through ObjectInputStream.
